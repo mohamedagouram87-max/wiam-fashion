@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-royal-white: #FFFFFF;
+  --color-soft-cream: #FAF8F5;
+  --color-camel: #B08968;
+  --color-camel-dark: #967253;
+  --color-deep-black: #111111;
+  --color-soft-border: #E8DFD3;
+  --font-sans: var(--font-cairo), "Cairo", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF8F5;
+  color: #111111;
+  font-family: var(--font-cairo), "Cairo", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
